@@ -7,7 +7,7 @@ catalog:
   vite: npm:@voidzero-dev/vite-plus-core@latest
   vitest: npm:@voidzero-dev/vite-plus-test@latest
   vite-plus: latest
-  vite-plugin-monkey: ^8.0.5
+  vite-plugin-monkey: ^8.1.0
   simple-icons: ^16.20.0
   hosted-git-info: ^10.1.0
   '@types/hosted-git-info': ^3.0.5
